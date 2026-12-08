@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07 10:05",
+  "last_updated": "2026-12-08 11:59",
   "etfs": {
     "00980A": {
       "code": "00980A",
@@ -133,16 +133,10 @@
       "subtype": "海外科技",
       "link": "https://www.taishinetf.com.tw/etf/00986a",
       "holdings": {
-        "GOOGL": 9.5,
-        "NVDA": 8.8,
-        "AVGO": 7.5,
-        "2330": 6.8,
-        "GS": 5.5,
-        "META": 5.2,
-        "MSFT": 4.8,
-        "AMZN": 4.5
+        "00919": 0.77,
+        "00878": 0.42
       },
-      "source": "fallback"
+      "source": "moneydj"
     },
     "00987A": {
       "code": "00987A",
@@ -171,15 +165,10 @@
       "subtype": "海外科技",
       "link": "https://www.uni-fund.com.tw/etf/00988a",
       "holdings": {
-        "MU": 9.8,
-        "GOOGL": 8.5,
-        "AVGO": 7.8,
-        "NVDA": 6.2,
-        "AMD": 5.5,
-        "MSFT": 5.0,
-        "2330": 4.8
+        "00919": 0.77,
+        "00878": 0.42
       },
-      "source": "fallback"
+      "source": "moneydj"
     },
     "00989A": {
       "code": "00989A",
@@ -206,14 +195,10 @@
       "subtype": "海外AI",
       "link": "https://www.yuantaetfs.com/product/detail/00990a",
       "holdings": {
-        "2330": 8.5,
-        "GOOGL": 7.8,
-        "NVDA": 7.5,
-        "AVGO": 6.8,
-        "MSFT": 6.2,
-        "TSM": 5.5
+        "00919": 0.77,
+        "00878": 0.42
       },
-      "source": "fallback"
+      "source": "moneydj"
     },
     "00991A": {
       "code": "00991A",
@@ -319,16 +304,10 @@
       "subtype": "台股均衡",
       "link": "https://www.chailease.com.tw/etf/00996a",
       "holdings": {
-        "2330": 11.5,
-        "2454": 7.2,
-        "2317": 5.5,
-        "6669": 4.8,
-        "3661": 4.3,
-        "2382": 3.9,
-        "2395": 3.5,
-        "4938": 3.2
+        "00919": 0.77,
+        "00878": 0.42
       },
-      "source": "fallback"
+      "source": "moneydj"
     },
     "00997A": {
       "code": "00997A",
@@ -355,15 +334,10 @@
       "subtype": "台股金融",
       "link": "https://www.fhtrust.com.tw/etf/00998a",
       "holdings": {
-        "2882": 12.5,
-        "5880": 11.8,
-        "2886": 10.5,
-        "2881": 9.8,
-        "2892": 9.2,
-        "5876": 8.5,
-        "2303": 7.8
+        "00919": 0.77,
+        "00878": 0.42
       },
-      "source": "fallback"
+      "source": "moneydj"
     },
     "00400A": {
       "code": "00400A",
@@ -558,18 +532,10 @@
       "subtype": "高息低波",
       "link": "https://www.yuantaetfs.com/product/detail/00713",
       "holdings": {
-        "4904": 9.8,
-        "2882": 8.5,
-        "5880": 7.8,
-        "2886": 7.2,
-        "2881": 6.8,
-        "5876": 6.5,
-        "2892": 5.8,
-        "1216": 5.2,
-        "2303": 4.8,
-        "2002": 4.5
+        "00919": 0.77,
+        "00878": 0.42
       },
-      "source": "fallback"
+      "source": "moneydj"
     },
     "006208": {
       "code": "006208",
@@ -663,16 +629,10 @@
       "subtype": "電動車",
       "link": "https://www.cathaysite.com.tw/etf/00893",
       "holdings": {
-        "2330": 8.5,
-        "6669": 7.5,
-        "3661": 6.8,
-        "3008": 6.0,
-        "4938": 5.5,
-        "2395": 4.8,
-        "2382": 4.2,
-        "6005": 3.8
+        "00919": 0.77,
+        "00878": 0.42
       },
-      "source": "fallback"
+      "source": "moneydj"
     },
     "00900": {
       "code": "00900",
@@ -745,18 +705,10 @@
       "subtype": "IC設計",
       "link": "https://www.taishinetf.com.tw/etf/00947",
       "holdings": {
-        "2454": 18.5,
-        "6669": 12.8,
-        "3661": 10.5,
-        "4938": 8.2,
-        "3034": 6.8,
-        "2379": 5.5,
-        "6176": 4.8,
-        "3231": 4.2,
-        "2344": 3.8,
-        "2327": 3.5
+        "00919": 0.77,
+        "00878": 0.42
       },
-      "source": "fallback"
+      "source": "moneydj"
     }
   }
 }
